@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "kind": "qualification_placeholder",
+  "generated_at": "2026-12-26T20:24:07Z",
+  "build": {
+    "build_id": "llama-ubuntu-rocm-gfx90a-x64.zip@51834067472",
+    "artifact": "llama-ubuntu-rocm-gfx90a-x64.zip",
+    "os": "ubuntu",
+    "gfx_family": "gfx90a",
+    "gpu_targets": [
+      "gfx90a"
+    ],
+    "rocm_version": "10.4.0a20261225",
+    "upstream_sha": "0376b39f91ade6d482b3a863771cb18114c6fa9e",
+    "release_tag": null,
+    "hardware_validated": false,
+    "hardware_gfx_target": null,
+    "run_id": "51834067472",
+    "run_attempt": "1",
+    "runner_env": null
+  },
+  "overall": "fail",
+  "published": false,
+  "counts": {
+    "pass": 0,
+    "fail": 0,
+    "warn": 0,
+    "skip": 0,
+    "total": 0
+  },
+  "tiers": {},
+  "qualified": false,
+  "blocked_by": [
+    "build failed"
+  ],
+  "build_result": "fail",
+  "gfx": {
+    "requested": [
+      "gfx90a"
+    ],
+    "present_in_binary": [],
+    "missing_from_binary": [
+      "gfx90a"
+    ],
+    "hardware_validated": []
+  }
+}
